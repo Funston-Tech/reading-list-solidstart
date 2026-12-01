@@ -1,0 +1,14 @@
+node_modules/
+.output/
+.vinxi/
+.cache/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
